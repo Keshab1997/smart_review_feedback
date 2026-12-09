@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../controller/smart_review_controller.dart';
 import '../models/review_strings.dart';
+import '../review_sheet_tokens.dart';
 
 enum _SheetStep { rate, feedback, thankYouStore, thankYouFeedback }
 
@@ -227,7 +228,7 @@ class _SmartReviewSheetState extends State<SmartReviewSheet> {
               icon: Icon(
                 active ? Icons.star_rounded : Icons.star_outline_rounded,
                 color: active
-                    ? const Color(0xFFF59E0B)
+                    ? ReviewSheetTokens.starGold
                     : colors.onSurfaceVariant.withValues(alpha: 0.45),
               ),
             );
